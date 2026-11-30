@@ -1,0 +1,25 @@
+{
+  "name": "rpg-final-task",
+  "version": "1.0.0",
+  "description": "Итоговое задание по курсу Разработка на JavaScript: RPG-персонажи и поединки",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/index.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 70
+      }
+    }
+  }
+}
